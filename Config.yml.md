@@ -25,5 +25,5 @@ material: icon_right_blue
   custom-material:
     source: "itemsadder"
     namespace: "_iainternal"
-`
+```
 This is the setup that I use on my own server, which runs ItemsAdder. This replaces the item with the arrow icon from ItemsAdder.
