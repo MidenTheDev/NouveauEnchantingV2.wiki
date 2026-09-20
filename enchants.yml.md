@@ -9,7 +9,7 @@ sharpness:
     - "#spears"
 ```
 
-Here, you can see we specify the name of the enchant as a configuration section, and inside that section make a list of the items and/or item tags the enchant can be applied on as well as specify the max level, in this case 5.
+Here, you can see we specify the name of the enchant as a configuration section, and inside that section make a list of the items and/or item tags the enchant can be applied on as well as specify the max level, in this case 5. These items, however, MUST be in the vanilla game, and cannot be custom items.
 
 The item tags are specified in the tags.yml file. Any item tags you create in the tags.yml file can be used freely in your enchants.yml. 
 
