@@ -6,6 +6,9 @@ The config-version is not something that should at all be edited by 99% of users
 # override-enchanting-table:
 By default, this is set to true. While set to true, when a player on your server attempts to open any Enchanting Table it will instead open the custom Enchanting Window. Setting this to false removes this behavior in case you, the server owner, intend to use a different method for accessing the custom enchanting window and want the regular one to remain.
 
+## play-sound-on-enchant
+By default, this is set to true. While set to true, the enchanting table sound effect will play when a player successfully enchants an item in the enchanting table. The volume of this sound is tied to the UI slider.
+
 # gui-info:
 This section of the config is meant for customizing the appearance of the custom enchanting window to suit your server's needs.
 
