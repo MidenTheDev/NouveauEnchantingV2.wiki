@@ -20,10 +20,10 @@ These options all specify which slot in the inventory are to be used for the too
 
 ## cost-preview-item:
 This section is here to allow you to customize how the cost preview item shows up in the enchanting gui. By default, you can set the material field to any vanilla material (this defaults to ENCHANTED_BOOK). However, you can also specify a custom item here following the same format as the materials.yml custom item format. For example:
-
-`material: icon_right_blue`
-  `custom-material:`
-    `source: "itemsadder"`
-    `namespace: "_iainternal"`
-
+```
+material: icon_right_blue
+  custom-material:
+    source: "itemsadder"
+    namespace: "_iainternal"
+`
 This is the setup that I use on my own server, which runs ItemsAdder. This replaces the item with the arrow icon from ItemsAdder.
