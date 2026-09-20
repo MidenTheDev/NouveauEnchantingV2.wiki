@@ -1,1 +1,3 @@
-Welcome to the NouveauEnchantingV2 wiki!
+Welcome to the NouveauEnchanting wiki!
+
+See the Table of Contents on the Right Side of this page for guides on how to configure each of the plugin's config files.
