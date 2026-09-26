@@ -1,5 +1,5 @@
 The tags.yml file allows you to specify custom item tags to be used in the enchants.yml file. This is done as follows:
-```
+```yaml
 swords:
   - copper_sword
   - diamond_sword
