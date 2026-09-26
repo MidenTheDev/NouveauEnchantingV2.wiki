@@ -160,3 +160,53 @@ ruby:
       material-cost: 20
 ```
 The "source" field is to specify _which_ plugin the item is coming from, in this case ItemsAdder, and the namespace is the namespace you used when creating the item in ItemsAdder itself. After this step, you're done! Restart your server to apply the changes and you will now be able to use your custom ItemsAdder material as a custom enchanting material.
+
+# Custom Enchanting Requirements
+Some server may want to impose _other_ requirements before the player is allowed to enchant an item, such as in an RPG server where a player has to increase their enchanting skill. Perhaps a player has to be a certain enchanting level before they are allowed to apply Sharpness 5 on their own weapons.
+
+Nouveau Enchanting supports several plugins that allow you to add custom requirements to enchants:
+
+## SeverLevels
+**(Introduced version NouveauEnchanting v1.0.1+)**
+
+Using ServerLevels, you can require the player to be a certain minimum level in a specific level system before they are allowed to apply the enchant. The level requirement will appear on the cost preview item, and if the player's level is too low a message will be sent to the player (You can also customize the message you want sent!) Here is an example using sharpness:
+```yaml
+QUARTZ:
+  sharpness:
+    1:
+      level-cost: 4
+      material-cost: 8
+      sl-requirements:
+        system-name: enchanting
+        level: 1
+        low-level-msg: "<red>Your enchanting level is too low! Current level: %level%, Required level: 1</red>"
+    2:
+      level-cost: 6
+      material-cost: 8
+      sl-requirements:
+        system-name: enchanting
+        level: 2
+    3:
+      level-cost: 6
+      material-cost: 12
+      sl-requirements:
+        system-name: enchanting
+        level: 3
+    4:
+      level-cost: 8
+      material-cost: 12
+      sl-requirements:
+        system-name: enchanting
+        level: 4
+    5:
+      level-cost: 8
+      material-cost: 20
+      sl-requirements:
+        system-name: enchanting
+        level: 5
+```
+First, we have to add the `sl-requirements` field, and inside it add the `system-name` option. system-name should be set to the name of the system you want to check the level for exactly as written in your ServerLevels levelsystems.yml. Then, add the `level` option and set it it to the _minimum_ required level to be able to apply the enchant.
+
+At this point, your system is set up and will work just fine. However, if you want to customize the message sent to the player when their level is too low, we have to add the `low-level-msg` option. In this message, "%level%" will be replaced by the player's current level. Like all messages in the plugin, this message also uses the MiniMessage format for color and formatting.
+
+In the above configuration, each level of sharpness requires 1 level in the enchanting system. So sharpness level 1 requires enchanting level 1, sharpness level 2 requires enchanting level 2, and so on.
