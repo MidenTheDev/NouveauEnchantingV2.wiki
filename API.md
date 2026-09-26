@@ -1,0 +1,35 @@
+# Loading the API
+## Maven
+For maven, first add the Jitpack repository to your repositories if you haven't already:
+```xml
+<repository>
+      <id>jitpack.io</id>
+      <url>https://www.jitpack.io</url>
+</repository>
+```
+And add the following in your dependencies:
+```xml
+<dependency>
+      <groupId>com.github.MidenTheDev</groupId>
+      <artifactId>NouveauEnchantingV2</artifactId>
+      <version>LATEST-RELEASE</version>
+</dependency>
+```
+
+## Gradle
+For Gradle, you first have to add the Jitpack repository in your settings.gradle file at the end of your repositories:
+```gradle
+	dependencyResolutionManagement {
+		repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+		repositories {
+			mavenCentral()
+			maven { url 'https://www.jitpack.io' }
+		}
+	}
+```
+Then add the following in your dependencies:
+```gradle
+dependencies {
+	        implementation 'com.github.MidenTheDev:NouveauEnchantingV2:LATEST-RELEASE'
+	}
+```
