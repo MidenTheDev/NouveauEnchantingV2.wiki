@@ -13,6 +13,7 @@ And add the following in your dependencies:
       <groupId>com.github.MidenTheDev</groupId>
       <artifactId>NouveauEnchantingV2</artifactId>
       <version>LATEST-RELEASE</version>
+      <scope>provided</scope>
 </dependency>
 ```
 
@@ -30,6 +31,6 @@ For Gradle, you first have to add the Jitpack repository in your settings.gradle
 Then add the following in your dependencies:
 ```gradle
 dependencies {
-	        implementation 'com.github.MidenTheDev:NouveauEnchantingV2:LATEST-RELEASE'
+	        compileOnly 'com.github.MidenTheDev:NouveauEnchantingV2:LATEST-RELEASE'
 	}
 ```
