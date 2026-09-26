@@ -3,7 +3,7 @@ Here is a full guide on how to use the materials.yml file to add your own Enchan
 # Formatting
 Lets start by looking at an example of one such recipe, this one sets the material QUARTZ to correspond with the Sharpness enchant:
 
-```
+```yaml
 QUARTZ:
   sharpness:
 ```
@@ -14,7 +14,7 @@ QUARTZ can be either uppercase or lowercase, it does not matter, but the enchant
 
 Inside the section we made for the enchantment, we are then going to make new sections for every level the enchant can be. Sharpness has a max level of 5, so we will make a section for each level 1-5 like so:
 
-```
+```yaml
 QUARTZ:
   sharpness:
     1:
@@ -26,7 +26,7 @@ QUARTZ:
 
 Once these sections for each level is created, we're then going to set a cost in levels and a cost in the amount of the specified material _for each level_.
 
-```
+```yaml
 QUARTZ:
   sharpness:
     1:
@@ -51,7 +51,7 @@ With that, your job is done! Now, when you go in-game and try to enchant somethi
 ## Multiple enchants for one material
 In some cases, you may want to have one material correspond to multiple different enchants. For example, it just makes sense that the Power on bows and Sharpness on swords come from the same material since both do practically the same thing. To accomplish this, all we're going to do is add a second configuration section for the power enchant inside the section for QUARTZ, like so:
 
-```
+```yaml
 QUARTZ:
   sharpness:
     1:
@@ -72,7 +72,7 @@ QUARTZ:
   power:
 ```
 And we're going to fill it in just like we did with sharpness:
-```
+```yaml
 QUARTZ:
   sharpness:
     1:
@@ -117,7 +117,7 @@ I mentioned before that you can use custom items from your other plugins as cust
 
 ## ItemsAdder
 To add a custom item from ItemsAdder as your enchanting material, you simply replace the vanilla material with your items ID (WITHOUT the namespace!) like so:
-```
+```yaml
 ruby:
   sharpness:
     1:
@@ -137,7 +137,7 @@ ruby:
       material-cost: 20
 ```
 Here, it is important to make sure that the material's ID is **lowercase**. Next, you're going to create a new configuration section underneath the material ID called custom-material that looks like this:
-```
+```yaml
 ruby:
   custom-material:
     source: "itemsadder"
