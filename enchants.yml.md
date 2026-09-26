@@ -1,6 +1,6 @@
 The plugin's enchants.yml file allows you to customize the enchants themselves. Currently, you can only specify the max level of the enchant as well as what items players are allowed to put the enchants on. Here is an example of a properly configured enchant in the enchants.yml file:
 
-```
+```yaml
 sharpness:
   max-level: 5
   allowed-items:
