@@ -113,7 +113,7 @@ Now, if you have quartz in your enchanting table, putting a sword in the tool sl
 It's important to make sure that you do not try and put two enchantments that apply to the same tools under the same material, as this will cause the plugin to not function properly. For example, you cannot put Mending and Unbreaking both under the same material as they both apply to the same tools. Another harder to notice example would be Sharpness and Efficiency. These should be on separate materials since both can be applied to axes, and having them as the same material will confuse the plugin when trying to enchant an Axe.
 
 # Custom Materials
-I mentioned before that you can use custom items from your other plugins as custom enchanting materials. As of right now, this functionality is limited to ItemsAdder, as I use ItemsAdder for my own server and it was the easiest to add support for. However, in the future, I intend to support more than just ItemsAdder, but support for plugins other than ItemsAdder and CraftEngine are low on my priority list.
+I mentioned before that you can use custom items from your other plugins as custom enchanting materials. As of right now, this functionality is limited to ItemsAdder and CraftEngine. However, in the future, I intend to support more than just these two plugins, but support for plugins other than ItemsAdder and CraftEngine are low on my priority list.
 
 ## ItemsAdder
 To add a custom item from ItemsAdder as your enchanting material, you simply replace the vanilla material with your items ID (WITHOUT the namespace!) like so:
