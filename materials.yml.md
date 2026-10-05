@@ -161,6 +161,31 @@ ruby:
 ```
 The "source" field is to specify _which_ plugin the item is coming from, in this case ItemsAdder, and the namespace is the namespace you used when creating the item in ItemsAdder itself. After this step, you're done! Restart your server to apply the changes and you will now be able to use your custom ItemsAdder material as a custom enchanting material.
 
+## CraftEngine
+Adding a custom item from CraftEngine as a material follows the exact same format as ItemsAdder above, but you will replace the `source` with CraftEngine like so:
+```yaml
+topaz:
+  custom-material:
+    source: "craftengine"
+    namespace: "default"
+  sharpness:
+    1:
+      level-cost: 4
+      material-cost: 8
+    2:
+      level-cost: 6
+      material-cost: 8
+    3:
+      level-cost: 6
+      material-cost: 12
+    4:
+      level-cost: 8
+      material-cost: 12
+    5:
+      level-cost: 8
+      material-cost: 20
+```
+
 # Custom Enchanting Requirements
 Some server may want to impose _other_ requirements before the player is allowed to enchant an item, such as in an RPG server where a player has to increase their enchanting skill. Perhaps a player has to be a certain enchanting level before they are allowed to apply Sharpness 5 on their own weapons.
 
