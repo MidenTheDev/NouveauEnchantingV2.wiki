@@ -1,4 +1,4 @@
-# Enchantment Effects:
+# Enchantment Effects (Added in 1.1.0):
 
 Effects are what an enchantment actually *does*. Nouveau Enchanting uses Minecraft's own enchantment effects, so the
 game applies them everywhere (enchanting tables, anvils, loot, commands, mob gear) with no plugin code.
