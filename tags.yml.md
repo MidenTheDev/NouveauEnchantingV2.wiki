@@ -1,3 +1,4 @@
+# !!! The tags.yml file is no longer used as of version 1.1.0!
 The tags.yml file allows you to specify custom item tags to be used in the enchants.yml file. This is done as follows:
 ```yaml
 swords:
